@@ -2,6 +2,8 @@
 
 Standard schema-version-1 projects compose frontend, Express backend, and deployment modules according to `projectType`.
 
+Detailed runtime guides: [[Standard-Frontend-Architecture|frontend]], [[Express-Architecture|Express backend]], [[Fullstack-Architecture|fullstack workspace]], and [[Compose-Architecture|Docker Compose]].
+
 ## Project families
 
 ### Frontend
@@ -109,4 +111,3 @@ The frontend and backend remain separate packages. Database and cache clients ar
 - Configuration compatibility: [`cli/src/config/schema.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/schema.ts)
 - Standard manifests: [`cli/templates/backend.express/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/backend.express/), [`cli/templates/database.postgres/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/database.postgres/), [`cli/templates/deployment.docker/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/deployment.docker/)
 - Matrix tests: [`cli/tests/generator/matrix.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/matrix.test.ts)
-

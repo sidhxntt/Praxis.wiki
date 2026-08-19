@@ -2,6 +2,8 @@
 
 Praxis Pro is the `pro-backend` project type in the normal `praxiflow` CLI. It is not a separate branch or executable. Schema version 2 records a backend stack, requested capabilities, resolved capabilities, and an optional Terraform cloud.
 
+Detailed runtime guides: [[Django-Architecture|Django/DRF]], [[Gin-Architecture|Go/Gin]], [[Capability-Architecture|capabilities]], [[Compose-Architecture|Compose]], [[Kubernetes-Architecture|Kubernetes]], and [[Terraform-Architecture|Terraform]].
+
 ## Resolution model
 
 ```mermaid
@@ -80,4 +82,3 @@ Praxis Pro produces a strong starting repository and executable operational wiri
 - Resolver: [`cli/src/config/resolver.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/resolver.ts)
 - Core/stack manifests: [`cli/templates/pro.core/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.core/), [`cli/templates/pro.django/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.django/), [`cli/templates/pro.gin/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.gin/)
 - Release matrix: [`cli/tests/generator/proMatrix.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proMatrix.test.ts)
-
