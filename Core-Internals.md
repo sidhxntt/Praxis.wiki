@@ -17,12 +17,12 @@ flowchart TD
 
 ## Reading order
 
-1. [[Architecture|System architecture]] for repository and trust boundaries.
-2. [[Repository-Map|Repository map]] for ownership.
-3. [[Code-Architecture|Code architecture]] for typed abstractions and dependency direction.
-4. [[Generation-Pipeline|Generation pipeline]] for execution order and failure behavior.
-5. [[Manifest-System|Manifest system]] for overlays, selectors, packages, environment, and patches.
-6. [[UI-Templates|UI templates]] for the separately generated visual-template artifacts.
+1. [[System architecture|Architecture]] for repository and trust boundaries.
+2. [[Repository map|Repository-Map]] for ownership.
+3. [[Code architecture|Code-Architecture]] for typed abstractions and dependency direction.
+4. [[Generation pipeline|Generation-Pipeline]] for execution order and failure behavior.
+5. [[Manifest system|Manifest-System]] for overlays, selectors, packages, environment, and patches.
+6. [[UI templates|UI-Templates]] for the separately generated visual-template artifacts.
 7. [[Testing|Testing]] for evidence requirements.
 
 ## Core invariants
@@ -45,4 +45,4 @@ flowchart TD
 - Composer: [`cli/src/composer/compose.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/composer/compose.ts)
 - Manifest types: [`cli/src/composer/manifest.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/composer/manifest.ts)
 
-For generated runtime behavior, continue to [[Template-Architecture|Praxis Template Architecture]].
+For generated runtime behavior, continue to [[Praxis Template Architecture|Template-Architecture]].

@@ -2,7 +2,7 @@
 
 Standard schema-version-1 projects compose frontend, Express backend, and deployment modules according to `projectType`.
 
-Detailed runtime guides: [[Standard-Frontend-Architecture|frontend]], [[Express-Architecture|Express backend]], [[Fullstack-Architecture|fullstack workspace]], and [[Compose-Architecture|Docker Compose]].
+Detailed runtime guides: [[frontend|Standard-Frontend-Architecture]], [[Express backend|Express-Architecture]], [[fullstack workspace|Fullstack-Architecture]], and [[Docker Compose|Compose-Architecture]].
 
 ## Project families
 

@@ -5,7 +5,7 @@ Generated repositories are owned by their users. Extend them using their framewo
 ## First inspection
 
 1. Read `praxis.config.json`.
-2. Resolve its [[Template-Agent-Guide|agent context]].
+2. Resolve its [[agent context|Template-Agent-Guide]].
 3. Identify runtime entry points and selected integrations.
 4. Read health/readiness/shutdown behavior.
 5. Inspect Compose/Kubernetes/Terraform only if present.
@@ -32,4 +32,4 @@ Keep handlers transport-oriented, services policy-oriented, and persistence behi
 
 ## Updating Praxis instead of one output
 
-If the improvement belongs in future generated projects, change the relevant manifest/overlays and contract tests in Praxis. Preserve selectors and patch anchors, regenerate representative outputs, and verify unselected configurations remain clean. Start with the [[Template-Agent-Guide|Template Agent Guide]].
+If the improvement belongs in future generated projects, change the relevant manifest/overlays and contract tests in Praxis. Preserve selectors and patch anchors, regenerate representative outputs, and verify unselected configurations remain clean. Start with the [[Template Agent Guide|Template-Agent-Guide]].

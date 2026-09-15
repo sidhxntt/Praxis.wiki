@@ -22,11 +22,11 @@ The configuration is the intent record. The resolver decides which modules parti
 
 ## Two documentation domains
 
-### [[Core-Internals|Praxis Core Internals]]
+### [[Praxis Core Internals|Core-Internals]]
 
 Read this when changing Praxis itself. It covers the repository, CLI, schemas, resolver, capability closure, manifests, composer, UI authoring pipeline, tests, and Wiki publication.
 
-### [[Template-Architecture|Praxis Template Architecture]]
+### [[Praxis Template Architecture|Template-Architecture]]
 
 Read this when working in or changing generated applications. It covers Standard frontend/Express/fullstack outputs, Django/DRF and Go/Gin Praxis Pro stacks, capability wiring, Docker Compose, Kubernetes, and Terraform.
 
@@ -41,15 +41,15 @@ The boundary matters: Core explains **how Praxis decides and writes**; Templates
 | Selection | Framework, database, auth, cache, deployment, UI | Stack plus requested/resolved operational capabilities |
 | Local topology | Docker when selected | Docker Compose always supplies the local production shape |
 | Cluster/cloud | Standard deployment modules | Kubernetes and AWS/Azure/GCP Terraform when selected |
-| Architecture guide | [[Standard-Projects|Standard projects]] | [[Praxis-Pro|Praxis Pro]] |
+| Architecture guide | [[Standard projects|Standard-Projects]] | [[Praxis Pro|Praxis-Pro]] |
 
 ## Choose your path
 
-- **Evaluating Praxis:** [[Overview|Overview]] → [[Architecture|System architecture]] → [[Standard-Projects|Standard projects]] or [[Praxis-Pro|Praxis Pro]].
-- **Using a generated repository:** [[Template-Architecture|Template architecture]] → choose the generated stack → [[Extending-Generated-Projects|extension guide]].
-- **Changing the generator:** [[Core-Internals|Core internals]] → [[Code-Architecture|code architecture]] → [[Generation-Pipeline|generation pipeline]] → [[Testing|testing]].
-- **Codex or Claude Code working on templates:** start with the [[Template-Agent-Guide|Template Agent Guide]], then resolve the exact context bundle.
-- **Publishing documentation:** [[Wiki-Publishing|Wiki publishing]].
+- **Evaluating Praxis:** [[Overview|Overview]] → [[System architecture|Architecture]] → [[Standard projects|Standard-Projects]] or [[Praxis Pro|Praxis-Pro]].
+- **Using a generated repository:** [[Template architecture|Template-Architecture]] → choose the generated stack → [[extension guide|Extending-Generated-Projects]].
+- **Changing the generator:** [[Core internals|Core-Internals]] → [[code architecture|Code-Architecture]] → [[generation pipeline|Generation-Pipeline]] → [[testing|Testing]].
+- **Codex or Claude Code working on templates:** start with the [[Template Agent Guide|Template-Agent-Guide]], then resolve the exact context bundle.
+- **Publishing documentation:** [[Wiki publishing|Wiki-Publishing]].
 
 ## Accuracy contract
 

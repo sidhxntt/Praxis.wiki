@@ -2,7 +2,7 @@
 
 This page traces runtime relationships inside generated outputs. Praxis itself is not present at runtime.
 
-For stack-specific directory maps, dependency wiring, lifecycle, capability integration, and extension points, use the canonical [[Express-Architecture|Express]], [[Django-Architecture|Django/DRF]], and [[Gin-Architecture|Go/Gin]] architecture pages.
+For stack-specific directory maps, dependency wiring, lifecycle, capability integration, and extension points, use the canonical [[Express|Express-Architecture]], [[Django/DRF|Django-Architecture]], and [[Go/Gin|Gin-Architecture]] architecture pages.
 
 ## Standard Express backend
 

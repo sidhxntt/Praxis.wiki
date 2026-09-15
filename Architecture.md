@@ -79,7 +79,7 @@ flowchart LR
     Praxis -. no runtime dependency .-> Runtime
 ```
 
-The [[Generated-Backends|Generated backends]] page describes the internal runtime topology of each backend family.
+The [[Generated backends|Generated-Backends]] page describes the internal runtime topology of each backend family.
 
 ## Current versus future
 

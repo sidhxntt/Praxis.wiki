@@ -2,7 +2,7 @@
 
 This page is a deterministic orientation path for Claude, Codex, and other coding agents. Treat repository state and tests as authoritative; documentation narrows where to inspect but does not replace inspection.
 
-For any generated-template task, the mandatory entry point is the [[Template-Agent-Guide|Template Agent Guide]]. Resolve the exact bounded context from `praxis.config.json` instead of attempting to load the whole Wiki indiscriminately.
+For any generated-template task, the mandatory entry point is the [[Template Agent Guide|Template-Agent-Guide]]. Resolve the exact bounded context from `praxis.config.json` instead of attempting to load the whole Wiki indiscriminately.
 
 ## Prompt for a new agent session
 
@@ -45,7 +45,7 @@ For non-template work, still require the agent to read `AGENTS.md`, inspect repo
 ## First five minutes
 
 1. Read [`README.md`](https://github.com/sidhxntt/Praxis/blob/main/README.md) for supported product surface.
-2. Read [[Terminology|Terminology]], [[Architecture|Architecture]], and [[Code-Architecture|Code architecture]].
+2. Read [[Terminology|Terminology]], [[Architecture|Architecture]], and [[Code architecture|Code-Architecture]].
 3. Inspect `git status` before editing; this repository may be shared by concurrent sessions.
 4. Identify whether the task belongs to `cli/`, `web/`, `docs/`, or root orchestration.
 5. For generation behavior, trace configuration → resolver → selected manifests → composer → tests.

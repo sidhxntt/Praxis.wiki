@@ -2,7 +2,7 @@
 
 Praxis Pro is the `pro-backend` project type in the normal `praxiflow` CLI. It is not a separate branch or executable. Schema version 2 records a backend stack, requested capabilities, resolved capabilities, and an optional Terraform cloud.
 
-Detailed runtime guides: [[Django-Architecture|Django/DRF]], [[Gin-Architecture|Go/Gin]], [[Capability-Architecture|capabilities]], [[Compose-Architecture|Compose]], [[Kubernetes-Architecture|Kubernetes]], and [[Terraform-Architecture|Terraform]].
+Detailed runtime guides: [[Django/DRF|Django-Architecture]], [[Go/Gin|Gin-Architecture]], [[capabilities|Capability-Architecture]], [[Compose|Compose-Architecture]], [[Kubernetes|Kubernetes-Architecture]], and [[Terraform|Terraform-Architecture]].
 
 ## Resolution model
 
