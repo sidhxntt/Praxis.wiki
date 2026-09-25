@@ -80,5 +80,5 @@ Praxis Pro produces a strong starting repository and executable operational wiri
 - Pro model: [`cli/src/config/pro.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/pro.ts)
 - Pro validation: [`cli/src/config/schema.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/schema.ts)
 - Resolver: [`cli/src/config/resolver.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/resolver.ts)
-- Core/stack manifests: [`cli/templates/pro.core/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.core/), [`cli/templates/pro.django/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.django/), [`cli/templates/pro.gin/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.gin/)
+- Core/stack manifests: [`cli/templates/pro/core/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/core/), [`cli/templates/pro/runtime/django/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/runtime/django/), [`cli/templates/pro/runtime/gin/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/runtime/gin/)
 - Release matrix: [`cli/tests/generator/proMatrix.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proMatrix.test.ts)

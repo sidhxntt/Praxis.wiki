@@ -67,8 +67,8 @@ Add handlers through the router, keep business policy in services, define narrow
 
 ## Authoritative sources and tests
 
-- Stack: [`cli/templates/pro.gin/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.gin/)
-- Core: [`cli/templates/pro.core/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.core/)
-- Capability examples: [`cli/templates/pro.capability.jwt-auth/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.capability.jwt-auth/), [`pro.capability.redis-cache/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.capability.redis-cache/)
+- Stack: [`cli/templates/pro/runtime/gin/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/runtime/gin/)
+- Core: [`cli/templates/pro/core/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/core/)
+- Capability examples: [`cli/templates/pro/capabilities/jwt-auth/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/capabilities/jwt-auth/), [`pro.capability.redis-cache/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/capabilities/redis-cache/)
 - Runtime contracts: [`cli/tests/generator/proRuntime.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proRuntime.test.ts)
 - Capability contracts: [`cli/tests/generator/proCapabilities.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proCapabilities.test.ts)

@@ -66,7 +66,7 @@ Add application routes and services as ordinary Express modules. When extending 
 
 ## Authoritative sources and tests
 
-- Base: [`cli/templates/backend.express/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/backend.express/)
-- Integrations: [`database.postgres/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/database.postgres/), [`database.mongo/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/database.mongo/), [`auth.self-hosted/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/auth.self-hosted/), [`cache.redis/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/cache.redis/), [`cache.memcached/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/cache.memcached/)
+- Base: [`cli/templates/standard/backend/express/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/backend/express/)
+- Integrations: [`database.postgres/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/database/postgres/), [`database.mongo/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/database/mongo/), [`auth.self-hosted/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/auth/self-hosted/), [`cache.redis/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/cache/redis/), [`cache.memcached/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/cache/memcached/)
 - Lifecycle contracts: [`cli/tests/generator/lifecycle.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/lifecycle.test.ts)
 - Composition matrix: [`cli/tests/generator/matrix.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/matrix.test.ts)

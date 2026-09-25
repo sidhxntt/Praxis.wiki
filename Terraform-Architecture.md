@@ -47,6 +47,6 @@ Conditional cache/storage/search files are selected from the resolved capability
 
 ## Authoritative sources and tests
 
-- Shared: [`cli/templates/pro.terraform.shared/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.terraform.shared/)
-- Clouds: [`pro.terraform.aws/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.terraform.aws/), [`pro.terraform.azure/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.terraform.azure/), [`pro.terraform.gcp/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.terraform.gcp/)
+- Shared: [`cli/templates/pro/infrastructure/terraform/shared/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/infrastructure/terraform/shared/)
+- Clouds: [`pro.terraform.aws/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/infrastructure/terraform/aws/), [`pro.terraform.azure/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/infrastructure/terraform/azure/), [`pro.terraform.gcp/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/infrastructure/terraform/gcp/)
 - Matrix: [`cli/tests/generator/proMatrix.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proMatrix.test.ts)
