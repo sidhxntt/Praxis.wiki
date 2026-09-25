@@ -48,7 +48,7 @@ The boundary matters: Core explains **how Praxis decides and writes**; Templates
 - **Evaluating Praxis:** [[Overview|Overview]] → [[System architecture|Architecture]] → [[Standard projects|Standard-Projects]] or [[Praxis Pro|Praxis-Pro]].
 - **Using a generated repository:** [[Template architecture|Template-Architecture]] → choose the generated stack → [[extension guide|Extending-Generated-Projects]].
 - **Changing the generator:** [[Core internals|Core-Internals]] → [[code architecture|Code-Architecture]] → [[generation pipeline|Generation-Pipeline]] → [[testing|Testing]].
-- **Codex or Claude Code working on templates:** start with the [[Template Agent Guide|Template-Agent-Guide]], then resolve the exact context bundle.
+- **Coding agent working on templates:** start with the [[Template Agent Guide|Template-Agent-Guide]], then resolve the exact context bundle.
 - **Publishing documentation:** [[Wiki publishing|Wiki-Publishing]].
 
 ## Accuracy contract
