@@ -40,7 +40,7 @@ The packages do not import each other's source. Environment configuration define
 
 ## Authoritative sources and tests
 
-- Workspace module: [`cli/templates/standard/base/workspace/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/base/workspace/)
+- Workspace module: [`cli/templates/base.workspace/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/base.workspace/)
 - Resolver scope: [`cli/src/config/resolver.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/resolver.ts)
 - Composer scope mapping: [`cli/src/composer/compose.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/composer/compose.ts)
 - Matrix tests: [`cli/tests/generator/matrix.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/matrix.test.ts)

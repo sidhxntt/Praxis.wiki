@@ -30,7 +30,7 @@ In a fullstack workspace the root scripts coordinate independent frontend/backen
 
 ## Authoritative sources and tests
 
-- Framework modules: [`cli/templates/standard/frontend/next/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/frontend/next/), [`frontend.vite/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/frontend/vite/), [`frontend.vue/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/frontend/vue/), [`frontend.astro/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/frontend/astro/), [`frontend.angular/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/frontend/angular/)
-- Styling: [`cli/templates/standard/styling/tailwind-shadcn/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/standard/styling/tailwind-shadcn/)
+- Framework modules: [`cli/templates/frontend.next/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/frontend.next/), [`frontend.vite/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/frontend.vite/), [`frontend.vue/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/frontend.vue/), [`frontend.astro/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/frontend.astro/), [`frontend.angular/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/frontend.angular/)
+- Styling: [`cli/templates/styling.tailwind-shadcn/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/styling.tailwind-shadcn/)
 - UI architecture: [[UI templates|UI-Templates]]
 - Matrix contracts: [`cli/tests/generator/matrix.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/matrix.test.ts)

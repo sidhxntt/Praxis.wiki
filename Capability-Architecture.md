@@ -39,5 +39,5 @@ An enabled capability must be executable, not merely documented: its dependencie
 
 - Capability list/closure: [`cli/src/config/pro.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/pro.ts)
 - Validation: [`cli/src/config/schema.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/schema.ts)
-- Modules: [`cli/templates/pro/capabilities/jwt-auth/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/capabilities/jwt-auth/)
+- Modules: [`cli/templates/pro.capability.jwt-auth/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.capability.jwt-auth/)
 - Contracts: [`cli/tests/generator/proCapabilities.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proCapabilities.test.ts), [`proMatrix.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proMatrix.test.ts)

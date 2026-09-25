@@ -40,6 +40,6 @@ Terraform may provision a cluster, registry, networking, managed database/cache/
 
 ## Authoritative sources and tests
 
-- Module: [`cli/templates/pro/infrastructure/kubernetes/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/infrastructure/kubernetes/)
+- Module: [`cli/templates/pro.kubernetes/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.kubernetes/)
 - Capability closure: [`cli/src/config/pro.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/pro.ts)
 - Matrix: [`cli/tests/generator/proMatrix.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proMatrix.test.ts)

@@ -67,8 +67,8 @@ Create bounded Django applications or focused `core` modules, keep views transpo
 
 ## Authoritative sources and tests
 
-- Stack: [`cli/templates/pro/runtime/django/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/runtime/django/)
-- Core: [`cli/templates/pro/core/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/core/)
-- Capabilities: [`cli/templates/pro/capabilities/jwt-auth/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/capabilities/jwt-auth/), [`pro.capability.background-jobs/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro/capabilities/background-jobs/)
+- Stack: [`cli/templates/pro.django/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.django/)
+- Core: [`cli/templates/pro.core/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.core/)
+- Capabilities: [`cli/templates/pro.capability.jwt-auth/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.capability.jwt-auth/), [`pro.capability.background-jobs/`](https://github.com/sidhxntt/Praxis/tree/main/cli/templates/pro.capability.background-jobs/)
 - Runtime contracts: [`cli/tests/generator/proRuntime.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proRuntime.test.ts)
 - Capability contracts: [`cli/tests/generator/proCapabilities.test.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/tests/generator/proCapabilities.test.ts)
