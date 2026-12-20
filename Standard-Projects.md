@@ -1,6 +1,6 @@
 # Standard Praxis projects
 
-Standard schema-version-1 projects compose frontend, Express backend, and deployment modules according to `projectType`.
+Standard projects (`schemaVersion` 3 today; version 1 files are still read) compose frontend, Express backend, and deployment modules according to `projectType`.
 
 Detailed runtime guides: [[frontend|Standard-Frontend-Architecture]], [[Express backend|Express-Architecture]], [[fullstack workspace|Fullstack-Architecture]], and [[Docker Compose|Compose-Architecture]].
 
