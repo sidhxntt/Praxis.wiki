@@ -93,5 +93,5 @@ Praxis is not:
 - Configuration model: [`cli/src/config/schema.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/schema.ts)
 - Module resolution: [`cli/src/config/resolver.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/config/resolver.ts)
 - Composition: [`cli/src/composer/compose.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/composer/compose.ts)
-- Legacy branch clone implementation: [`cli/src/controllers/cloneRepo.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/controllers/cloneRepo.ts)
+- Generation and post-generation steps: [`cli/src/generator/generate.ts`](https://github.com/sidhxntt/Praxis/blob/main/cli/src/generator/generate.ts)
 - Public website: [`web/`](https://github.com/sidhxntt/Praxis/tree/main/web/)
